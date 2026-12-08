@@ -6,7 +6,7 @@ This repository draft contains author-generated code and associated files for Fi
 
 | Figure | Directory | Code | Included data |
 | --- | --- | --- | --- |
-| Fig S9 | embo_report | plot_supernatants.py | 44319_2025_607_MOESM1_ESM.xlsx; reference PDF supernatants_gene_rank.pdf |
+| Fig S9 | Protein_data | plot_supernatants.py | 44319_2025_607_MOESM1_ESM.xlsx; reference PDF supernatants_gene_rank.pdf |
 | Fig 6A | LC-MS | plot_fig6A.R | HeLa_h12.txt |
 | Fig 4C | MACS2 | prepare_bam.sh; Macs.sh| reference/HIV-1-IIIB.fa (header accession KJ925006.1) |
 
