@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+*.bam
+*.bai
+*.sam
+*.fq.gz
+*.fastq.gz
+MACS2/results/
+.DS_Store

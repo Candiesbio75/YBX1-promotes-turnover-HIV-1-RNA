@@ -1,0 +1,2 @@
+Code license: pending selection by the copyright holders. No open-source permission is asserted by this package yet.
+Third-party data and fonts are not automatically covered by any future code license. Confirm the Fig S9 workbook source and redistribution conditions before public release.
