@@ -69,8 +69,7 @@ The original peak-calling command is in Macs.sh. After preprocessing IP and inpu
 bash run_peaks.sh
 ```
 
-Parameters: BAM input, --nomodel, --keep-dup all, effective genome size 9000 and q-value 0.05. The duplicate --keep-dup option is preserved from the source. These parameters are documented as supplied, not independently validated.
-
+Parameters: BAM input, --nomodel, --keep-dup all, effective genome size 9000 and q-value 0.05. The duplicate --keep-dup option is preserved from the source.
 
 ## Data access and reference information
 
