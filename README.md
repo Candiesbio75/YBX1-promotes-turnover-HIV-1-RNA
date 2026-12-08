@@ -59,7 +59,7 @@ plot_fig6A.R preserves the first plotting block of the original script with rela
 
 ## Fig 4C: sequencing preprocessing and peak calling
 
-See MACS2/PREPROCESSING.md for commands. IP and Input samples receive the same processing separately. prepare_bam.sh replaces server-specific paths with arguments while preserving the supplied analysis parameters. The supplied HIV reference is included. Input FASTQs and the human reference/index are not included.
+See MACS2/PREPROCESSING.md for commands. IP and Input samples receive the same processing separately. prepare_bam.sh replaces server-specific paths with arguments while preserving the supplied analysis parameters. The supplied HIV reference is included. The HIV-1 reference sequence is included in this repository. The human reference genome (GRCh37.p11, Ensembl release 72) is available from the Ensembl database.
 
 The preprocessing workflow performs adapter/quality trimming, human alignment and viral alignment of pairs not aligned concordantly to human, followed by MAPQ>=20 filtering and sorting. The author confirmed that the final virus/sort.bam files are directly renamed IP_sr.bam and input_sr.bam, respectively, with no additional processing. run_peaks.sh copies them under these names while retaining the original output files.
 
@@ -74,5 +74,5 @@ Parameters: BAM input, --nomodel, --keep-dup all, effective genome size 9000 and
 
 ## Data access and reference information
 
-Raw sequencing data are deposited in GSA-Human at the National Genomics Data Center under project accession **PRJCA056327**: [project search and data access](https://ngdc.cncb.ac.cn/gsa-human/advanced-search/search?keyword=PRJCA056327). 
+Raw sequencing data are deposited in GSA-Human at the National Genomics Data Center under project accession PRJCA056327: [project search and data access](https://ngdc.cncb.ac.cn/gsa-human/advanced-search/search?keyword=PRJCA056327). Sample groups, run accessions and paired-end R1/R2 file relationships are documented in the GSA-Human database records.
 
